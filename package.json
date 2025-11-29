@@ -1,0 +1,23 @@
+{
+  "name": "typescript-university-management",
+  "version": "1.0.0",
+  "description": "Система управління навчальним процесом університету на TypeScript",
+  "main": "university-management.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/university-management.js"
+  },
+  "keywords": [
+    "typescript",
+    "university",
+    "management",
+    "enum"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/node": "^20.10.0"
+  }
+}
+
